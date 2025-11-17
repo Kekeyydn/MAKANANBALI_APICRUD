@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">MyFamily</string>
+    <string name="header_title">Keluarga Kecilku</string>
+    <!-- Kayla -->
+    <string name="kayla_desc">
+        Ni Putu Kayla, anak pertama, lahir di Jakarta, agama Hindu,
+        menempuh pendidikan S1 Informatika di UPN "Veteran" Jakarta.
+    </string>
+
+    <!-- Papa -->
+    <string name="papa_desc">
+        Papa, I Kade Budiarta, lahir di Bali, agama Hindu,
+        lulusan S1 Teknik Otomotif.
+    </string>
+
+    <!-- Mama -->
+    <string name="mama_desc">
+        Mama, Ni Gusti Ayu Nyoman, lahir di Jakarta, agama Hindu,
+        lulusan S1 Manajemen Informatika.
+    </string>
+
+    <!-- Nadya -->
+    <string name="nadya_desc">
+        Ni Made Nadya, anak kedua, lahir di Jakarta, agama Hindu,
+        menempuh pendidikan S1 Manajemen di Universitas Udayana, Bali.
+    </string>
+
+    <!-- Wira -->
+    <string name="wira_desc">
+        I Komang Wira, anak ketiga, lahir di Tangerang Selatan, agama Hindu,
+        menempuh SMP kelas 3 di SMPN 3 Tangerang Selatan.
+    </string>
+
+</resources>

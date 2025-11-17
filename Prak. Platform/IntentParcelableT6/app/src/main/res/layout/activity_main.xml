@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/lightGrey">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/tv_header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="?attr/actionBarSize"
+        android:background="@color/green"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+        app:title="Aneka Resep"
+        app:titleTextColor="@android:color/white" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/iv_header"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/resep"/>
+
+            <!-- Tombol Resep -->
+            <Button
+                android:id="@+id/btn_ayam"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Ayam Goreng Kipas"
+                android:layout_marginTop="20dp"
+                android:backgroundTint="@color/green"
+                android:textColor="@android:color/white" />
+
+            <Button
+                android:id="@+id/btn_nasi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nasi Daun Jeruk"
+                android:layout_marginTop="12dp"
+                android:backgroundTint="@color/green"
+                android:textColor="@android:color/white" />
+
+            <Button
+                android:id="@+id/btn_kwetiaw"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Kwetiaw Goreng"
+                android:layout_marginTop="12dp"
+                android:backgroundTint="@color/green"
+                android:textColor="@android:color/white" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

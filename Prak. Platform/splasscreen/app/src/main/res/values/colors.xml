@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#E0E0E0</color> <!-- putih -->
+    <color name="colorPrimaryDark">#FFFFFF</color> <!-- abu terang -->
+    <color name="colorAccent">#4CAF50</color> <!-- hijau aksen -->
+</resources>

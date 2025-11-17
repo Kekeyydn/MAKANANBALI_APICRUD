@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bgLight"
+    android:padding="20dp">
+
+    <!-- Heading -->
+    <TextView
+        android:id="@+id/tvHeading"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Rekomendasi Device Keren"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/primaryColor"
+        android:gravity="center"
+        android:layout_marginBottom="30dp"/>
+
+    <!-- Tombol Produk -->
+    <Button
+        android:id="@+id/btnProduk1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Laptop ASUS Vivobook"
+        android:textAllCaps="false"
+        android:backgroundTint="@color/primaryColor"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="15dp"/>
+
+    <Button
+        android:id="@+id/btnProduk2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Samsung S24"
+        android:textAllCaps="false"
+        android:backgroundTint="@color/primaryColor"
+        android:textColor="@android:color/white"/>
+</LinearLayout>

@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">P3TeoriKayla</string>
+    <string name="title_app">Itung-Itungan</string>
+    <string name="income">Masukkan Pemasukan</string>
+    <string name="outcome">Masukkan Pengeluaran</string>
+    <string name="btn_hitung">Hitung Sisa</string>
+    <string name="hasil_awal">Sisa Uang: Rp 0</string>
+</resources>

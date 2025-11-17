@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#4A90E2</color>
+    <color name="colorPrimaryDark">#3B6BA5</color>
+    <color name="colorAccent">#C68B59</color>
+    <color name="colorBackground">#FFF8F2</color>
+    <color name="colorDivider">#DADADA</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Warna teks -->
+    <color name="textColor">#333333</color>
+    <color name="textColorSecondary">#666666</color>
+
+</resources>

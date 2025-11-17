@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Theme utama aplikasi -->
+    <style name="Theme.P3TeoriKayla" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:buttonStyle">@style/CustomButton</item>
+        <item name="android:editTextStyle">@style/CustomEditText</item>
+        <item name="android:textViewStyle">@style/DefaultText</item>
+    </style>
+
+</resources>

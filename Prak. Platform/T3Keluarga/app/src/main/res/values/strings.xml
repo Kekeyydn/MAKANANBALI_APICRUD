@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">T3Keluarga</string>
+
+    <!-- Header -->
+    <string name="family">Keluarga Saya</string>
+    <string name="me">Tentang Saya</string>
+    <string name="my_name">Nama Saya</string>
+    <string name="button_text">Hubungi Saya</string>
+
+    <!-- Deskripsi Keluarga -->
+    <string name="family_desc">
+        Papa, bernama I Kade Budiarta, lahir di Bali, beragama Hindu, lulusan S1 Pendidikan Teknik Otomotif di Universitas Negeri Yogyakarta.\n\n
+        Mama, bernama Ni Gusti Ayu Nyoman, lahir di Jakarta, beragama Hindu, lulusan S1 Manajemen Informatika di Universitas Gunadarma.\n\n
+        Adik pertama saya, Ni Made Nadya, lahir di Jakarta, beragama Hindu, saat ini menempuh pendidikan S1 Manajemen di Universitas Udayana.\n\n
+        Adik terakhir saya, I Komang Adiarta, lahir di Jakarta, beragama Hindu, saat ini menempuh pendidikan di Sekolah Menengah Pertama, SMP Negeri 3 Tangerang Selatan.
+    </string>
+
+    <!-- Deskripsi Pribadi -->
+    <string name="my_bio">
+        Saya, Ni Putu Kayla Anandani, lahir di Jakarta, beragama Hindu, dan saat ini sedang menempuh pendidikan S1 Informatika di Universitas Pembangunan Nasional "Veteran" Jakarta.
+    </string>
+</resources>

@@ -1,0 +1,34 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme -->
+    <style name="Theme.T3Keluarga" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Warna header -->
+        <item name="colorPrimary">#607D8B</item>   <!-- abu-abu -->
+        <item name="colorPrimaryVariant">#455A64</item> <!-- abu-abu lebih gelap -->
+        <item name="colorOnPrimary">#FFFFFF</item> <!-- teks putih -->
+
+        <!-- Warna secondary -->
+        <item name="colorSecondary">#FF5722</item>
+        <item name="colorOnSecondary">#000000</item>
+    </style>
+
+    <!-- Text Style -->
+    <style name="TextContent">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="TextContent.Subtitle">
+        <item name="android:textColor">@color/secondary</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <!-- Button Style -->
+    <style name="ButtonGeneral">
+        <item name="android:backgroundTint">@color/text_secondary</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">16dp</item>
+    </style>
+
+</resources>

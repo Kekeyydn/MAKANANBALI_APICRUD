@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp">
+
+    <!--Judul-->
+    <TextView
+        android:id="@+id/tvJudul"
+        style="@style/TitleText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/title_app"/>
+
+    <!--Input pemasukan-->
+    <EditText
+        android:id="@+id/inputMasuk"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/income"/>
+
+    <!--Input pengeluaran-->
+    <EditText
+        android:id="@+id/inputKeluar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/outcome"/>
+
+    <!--Tombol hitung-->
+    <Button
+        android:id="@+id/btnHitung"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_hitung"/>
+
+    <!--Hasil-->
+    <TextView
+        android:id="@+id/tvHasil"
+        style="@style/ResultText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/hasil_awal"/>
+</LinearLayout>

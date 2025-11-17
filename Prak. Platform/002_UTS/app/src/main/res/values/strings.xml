@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">002_UTS</string>
+    <!-- Data Makanan -->
+    <string name="nama_makanan">Ketoprak</string>
+    <string name="asal_makanan">Asal: Cirebon</string>
+    <string name="harga_makanan">Harga: Rp15.000-25.000/porsi</string>
+    <string name="deskripsi_makanan">
+        Ketoprak itu makanan dari Cirebon, dia itu isinya ketupat, toge, bihun, tahu, dan bumbu kacang.
+        Saya suka ketoprak karena dari bumbu kacangnya. Saya menyukai segala jenis makanan dengan bumbu kacang
+        seperti gado-gado dan sebagiannya. Rasanya itu unik bumbu kacang bercampur dengan segarnya
+        sayur yang ada, makanya saya suka.
+    </string>
+
+    <!-- Data Pribadi -->
+    <string name="data_pribadi">
+        Nama: Ni Putu Kayla Anandani\n
+        NIM: 2210511002\n
+        Prodi: Informatika S1\n
+        Kelas: A
+    </string>
+
+    <!-- Data Destinasi Impian -->
+    <string name="judul_destinasi">Destinasi Wisata Impian</string>
+    <string name="nama_destinasi">Pulau Lombok</string>
+    <string name="lokasi_destinasi">Provinsi Nusa Tenggara Barat, Indonesia</string>
+    <string name="keunikan_destinasi">
+        <![CDATA[
+        Pantai Kuta Mandalika, Pantai Tangsi, Gili Trawangan, dan Gunung Rinjani.
+        Lombok terkenal akan alamnya yang indah, laut biru jernih, ada juga pantai
+        yang memiliki pasir berwarna pink, serta budaya Sasak yang unik dan ramah.
+        ]]>
+    </string>
+
+        <string name="btn_kembali">Kembali ke Makanan Favorit</string>
+</resources>
+

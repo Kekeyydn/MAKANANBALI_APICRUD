@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">dompetKu</string>
+    <string name="judul">Catatan Keuangan</string>
+    <string name="tanggal">Tanggal</string>
+    <string name="pemasukan">Pemasukan</string>
+    <string name="pengeluaran">Pengeluaran</string>
+    <string name="sisa_uang">Sisa Uang</string>
+    <string name="submit">Hitung &amp; Simpan</string>
+    <string name="hasil_default">0</string>
+</resources>

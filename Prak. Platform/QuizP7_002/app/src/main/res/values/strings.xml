@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My Family</string>
+    <string name="desc_foto_keluarga">Foto keluarga</string>
+    <string name="desc_foto_pribadi">Foto pribadi</string>
+    <string name="judul_profil">Profil Saya</string>
+    <string name="deskripsi_profil">Saya adalah pribadi yang cepat belajar dan selalu berusaha memberikan yang terbaik. Saat ini, saya mendalami pemrograman web dan mobile, sekaligus memiliki pengalaman sebagai QA tester, sehingga terbiasa bekerja dengan teliti dan fokus pada kualitas produk. Dengan kemampuan belajar yang cepat dan minat kuat di bidang teknologi, saya yakin dapat memberikan kontribusi positif bagi perusahaan.</string>
+    <string name="judul_detail">Detail</string>
+    <string name="detail_nama">Nama: Ni Putu Kayla Anandani</string>
+    <string name="detail_nim">NIM: 2210511002</string>
+    <string name="detail_prodi">Prodi: Informatika S1</string>
+    <string name="detail_kelas">Kelas: A</string>
+    <string name="nama_pribadi">Ni Putu Kayla Anandani</string>
+    <string name="teks_tombol_jadwal">Detail Jadwal Kuliah Semester 7</string>
+    <string name="judul_jadwal">Jadwal Kuliah Saya di Semester 7</string>
+    <string name="jadwal_senin">Senin: - (Kosong)</string>
+    <string name="jadwal_selasa">Selasa:\n\u2022 Internet of Things (07.10 - 8.50)\n\u2022 Praktikum Internet of Things (13.00 - 14.40)\n\u2022 Manajemen Proyek Perangkat Lunak (15.30-18.00)</string>
+    <string name="jadwal_rabu">Rabu:\n\u2022 Kompleksitas Algoritma (08.50-10.30)</string>
+    <string name="jadwal_kamis">Kamis: - (Kosong)</string>
+    <string name="jadwal_jumat">Jumat:\n\u2022 Pemrograman Berbasis Platform (09.40-11.20)\n\u2022 Praktikum Pemrograman Berbasis Platform (13.30-15.10)</string>
+</resources>
